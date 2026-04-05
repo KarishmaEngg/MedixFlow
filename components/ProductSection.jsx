@@ -55,7 +55,7 @@ function ProductCard({ p }) {
       </div>
 
       {/* Button color changed to match theme */}
-      <button className="mt-4 w-full bg-[#c89b5b] text-white py-2 rounded text-xs font-bold tracking-widest hover:bg-[#b0854a] transition uppercase">
+      <button className="mt-4 w-full bg-[#e11d48] text-white py-2 rounded text-xs font-bold tracking-widest hover:bg-[#b0854a] transition uppercase">
         Add to Cart
       </button>
     </div>

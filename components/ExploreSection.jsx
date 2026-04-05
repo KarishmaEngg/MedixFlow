@@ -21,7 +21,7 @@ export default function InteractiveExplore() {
 
             <h2 className="text-[38px] md:text-[52px] font-serif uppercase tracking-tight text-black leading-[1.1]">
               Explore the World of <br/> 
-              <span className="text-[#c89b5b]">Alhawat Medical</span>
+              <span className="text-[#e11d48]">Alhawat Medical</span>
             </h2>
           </div>
 
@@ -75,7 +75,7 @@ export default function InteractiveExplore() {
             { stat: "24/7", text: "AVAILABILITY" }
           ].map((item, idx) => (
             <div key={idx} className="space-y-2 group">
-              <h3 className="text-[34px] md:text-[44px] font-serif text-black group-hover:text-[#c89b5b] transition-colors">
+              <h3 className="text-[34px] md:text-[44px] font-serif text-[#e11d48] group-hover:text-[#e11d48] transition-colors">
                 {item.stat}
               </h3>
               <p className="text-[10px] tracking-widest text-gray-400 uppercase font-bold">

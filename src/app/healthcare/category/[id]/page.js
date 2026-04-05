@@ -5,8 +5,8 @@ import { categoryData } from "@/data/healthcareData";
 
 import Link from "next/link";
 import { useCart } from "@/context/CartContext"; // ✅ Cart Context Import
-import Navbar from "../../../../../components/Navbar";
 import Footer from "../../../../../components/Footer";
+import Navbar from "../../../../../components/Navbar";
 
 export default function CategoryDetailPage() {
   const params = useParams();
@@ -189,7 +189,7 @@ export default function CategoryDetailPage() {
                   {/* ✅ Working Add to Cart Button */}
                   <button 
                     onClick={() => addToCart(product)}
-                    className="w-full py-2.5 bg-white border-2 border-teal-800 text-teal-800 rounded-lg text-xs font-bold hover:bg-teal-800 hover:text-white transition-all duration-300 uppercase tracking-wider"
+                    className="w-full py-2.5 bg-white border-2 border-[#e11d48] text-[#e11d48] rounded-lg text-xs font-bold hover:bg-[#e11d48] hover:text-white transition-all duration-300 uppercase tracking-wider"
                   >
                     Add to Cart
                   </button>

@@ -44,14 +44,14 @@ export default function HeroSection() {
         <div className="max-w-xl">
           
           {/* ✅ Responsive Heading - Tablet/Mobile friendly */}
-          <h1 className="text-[32px] md:text-[42px] leading-[1.2] md:leading-[1.3] text-[#6b5b4b] font-serif drop-shadow-md">
+          <h1 className="text-[32px] md:text-[42px] leading-[1.2] md:leading-[1.3] text-black font-serif drop-shadow-md">
             At Alhawat Medical Store, we believe that health is something that’s worth caring 
             for with the world.
           </h1>
 
           {/* ✅ Responsive Search Box */}
-          <div className="mt-6 md:mt-8 flex items-center border border-[#c89b5b] w-full max-w-[420px] h-[50px] md:h-[55px] bg-white/90 backdrop-blur-sm shadow-sm">
-            <div className="px-3 md:px-4 text-[#c89b5b]">
+          <div className="mt-6 md:mt-8 flex items-center border border-[#e11d48] w-full max-w-[420px] h-[50px] md:h-[55px] bg-white/90 backdrop-blur-sm shadow-sm">
+            <div className="px-3 md:px-4 text-[#e11d48]">
               <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
                 <circle cx="11" cy="11" r="7" />
                 <line x1="20" y1="20" x2="16.5" y2="16.5" />
@@ -84,7 +84,7 @@ export default function HeroSection() {
             key={i}
             onClick={() => setCurrent(i)}
             className={`w-2.5 h-2.5 md:w-3 h-3 rounded-full cursor-pointer transition ${
-              current === i ? "bg-[#c89b5b] scale-110" : "bg-gray-300"
+              current === i ? "bg-[#e11d48] scale-110" : "bg-gray-300"
             }`}
           />
         ))}
