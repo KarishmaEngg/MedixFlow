@@ -176,7 +176,7 @@ export default function ProductPage() {
             </div>
 
             {currentProducts.length > 0 ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10">
+  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
                 {currentProducts.map((product) => (
                   <div key={product.id} className="group bg-white rounded-[2.5rem] border border-gray-100 hover:border-[#e11d48]/30 hover:shadow-2xl transition-all duration-500 overflow-hidden flex flex-col">
                     <div className="relative aspect-[4/5] overflow-hidden bg-[#f9f9f7]">
