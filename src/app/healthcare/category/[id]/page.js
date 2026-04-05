@@ -5,8 +5,9 @@ import { categoryData } from "@/data/healthcareData";
 
 import Link from "next/link";
 import { useCart } from "@/context/CartContext"; // ✅ Cart Context Import
-import Footer from "../../../../../components/Footer";
 import Navbar from "../../../../../components/Navbar";
+import Footer from "../../../../../components/Footer";
+
 
 export default function CategoryDetailPage() {
   const params = useParams();
@@ -85,7 +86,7 @@ export default function CategoryDetailPage() {
 
   return (
     <div className="bg-[#f4f7f4] min-h-screen font-sans">
-      <Navbar />
+      <Navbar /> {/* ✅ Navbar include kiya */}
       
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-4">
         {/* Breadcrumbs */}
