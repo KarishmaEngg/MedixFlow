@@ -21,7 +21,7 @@ export default function InteractiveExplore() {
 
             <h2 className="text-[38px] md:text-[52px] font-serif uppercase tracking-tight text-black leading-[1.1]">
               Explore the World of <br/> 
-              <span className="text-[#e11d48]">Alhawat Medical</span>
+              <span className="text-[#e11d48]">MadixFlow Medical</span>
             </h2>
           </div>
 
@@ -47,7 +47,7 @@ export default function InteractiveExplore() {
             </p>
             
             <p className="text-[13px] text-gray-500 border-t border-gray-200 pt-6">
-              This commitment to your health is what keeps us going every day at Alhawat Medical.
+              This commitment to your health is what keeps us going every day at MadixFlow Medical.
             </p>
           </div>
         </div>

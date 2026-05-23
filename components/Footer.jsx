@@ -10,7 +10,7 @@ export default function Footer() {
         {/* Column 1: Brand Info */}
         <div className="space-y-4">
           <h3 className="text-2xl font-serif font-bold text-[#6b5b4b]">
-            ALHAWAT <span className="text-[#e11d48]">MEDICAL</span>
+            MadixFlow <span className="text-[#e11d48]">MEDICAL</span>
           </h3>
           <p className="text-gray-500 text-sm leading-6">
             Providing trusted healthcare solutions and quality medicines for over 15 years. 
@@ -67,7 +67,7 @@ export default function Footer() {
             <button className="text-[#e11d48] font-bold text-xs uppercase tracking-widest ml-2">Join</button>
           </div>
           <div className="mt-6 text-gray-500 text-sm italic">
-            Email: info@alhawathshop.com
+            Email: info@MadixFlowhshop.com
           </div>
         </div>
 
@@ -76,7 +76,7 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-4">
         <p className="text-gray-400 text-xs">
-          © 2026 Alhawat Medical Store. All Rights Reserved.
+          © 2026 MadixFlow Medical Store. All Rights Reserved.
         </p>
         <div className="flex gap-6 text-xs text-gray-400">
           <Link href="#" className="hover:text-gray-600">Privacy Policy</Link>

@@ -267,7 +267,7 @@ export default function ServicesPage() {
       {/* --- WHY TRUST US --- */}
       <section className="bg-[#92104d] py-20 px-6">
         <div className="max-w-7xl mx-auto text-center mb-16">
-          <h2 className="text-3xl font-serif text-white">Why Choose Alhawat Medical?</h2>
+          <h2 className="text-3xl font-serif text-white">Why Choose MadixFlow Medical?</h2>
           <div className="w-16 h-[1px] bg-[#e11d48] mx-auto mt-4"></div>
         </div>
         <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">

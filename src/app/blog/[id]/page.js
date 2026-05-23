@@ -69,17 +69,17 @@ export default function SingleBlogPage() {
             
             <blockquote className="bg-[#1a1a1a] p-10 rounded-3xl border-l-8 border-[#e11d48] text-white italic text-xl relative overflow-hidden">
                 <span className="absolute top-4 left-4 text-6xl opacity-10 font-serif">“</span>
-                "Quality is not an act, it is a habit. At Alhawat Pharmacy, we ensure every medicine meets the highest standards."
+                "Quality is not an act, it is a habit. At MadixFlow Pharmacy, we ensure every medicine meets the highest standards."
             </blockquote>
 
-            <p>Our commitment to your health is what keeps us going every day at Alhawat Medical.</p>
+            <p>Our commitment to your health is what keeps us going every day at MadixFlow Medical.</p>
           </div>
 
           {/* Author Box */}
           <div className="bg-white p-8 rounded-[30px] shadow-sm border border-gray-100 flex flex-col md:flex-row items-center gap-6 mt-12">
             <img src="https://randomuser.me/api/portraits/men/32.jpg" className="w-24 h-24 rounded-full object-cover border-4 border-[#fdf2e9]" alt="Author" />
             <div className="text-center md:text-left">
-                <h4 className="text-xl font-bold text-black">Dr. Alok Alhawat</h4>
+                <h4 className="text-xl font-bold text-black">Dr. Alok MadixFlow</h4>
                 <p className="text-[#e11d48] text-sm font-bold uppercase mb-2">Senior Pharmacist</p>
                 <p className="text-gray-500 text-sm">Dedicated to providing authentic healthcare advice.</p>
             </div>

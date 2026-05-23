@@ -45,7 +45,7 @@ export default function HeroSection() {
           
           {/* ✅ Responsive Heading - Tablet/Mobile friendly */}
           <h1 className="text-[32px] md:text-[42px] leading-[1.2] md:leading-[1.3] text-black font-serif drop-shadow-md">
-            At Alhawat Medical Store, we believe that health is something that’s worth caring 
+            At MadixFlow Medical Store, we believe that health is something that’s worth caring 
             for with the world.
           </h1>
 

@@ -36,7 +36,7 @@ export default function ProductPage() {
   const [currentPage, setCurrentPage] = useState(1);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false); // Mobile Sidebar State
   
-  const { addToCart } = useCart(); // ✅ addToCart function nikala context se
+  const { addToCart } = useCart(); // 
   const productsPerPage = 9;
   const scrollRef = useRef(null);
 

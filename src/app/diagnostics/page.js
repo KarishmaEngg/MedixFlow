@@ -134,7 +134,7 @@ export default function DiagnosticsPage() {
           </span>
           
           <h1 className="text-[40px] md:text-[64px] font-serif leading-tight mb-8">
-           <span className="text-[#e11d48]">Alhawat</span>Pathology & Lab Tests
+           <span className="text-[#e11d48]">MadixFlow</span>Pathology & Lab Tests
           </h1>
           
           {/* Decorative Gradient Line */}
@@ -218,7 +218,7 @@ export default function DiagnosticsPage() {
 
         {/* Why Trust Section */}
         <section className="bg-[#92104d] rounded-[3rem] p-10 md:p-16 text-white text-center">
-          <h2 className="text-3xl md:text-4xl font-serif mb-12 text-[white]">Why Trust Alhawat Medical?</h2>
+          <h2 className="text-3xl md:text-4xl font-serif mb-12 text-[white]">Why Trust MadixFlow Medical?</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
               { label: "NABL Certified Labs", val: "100%" },

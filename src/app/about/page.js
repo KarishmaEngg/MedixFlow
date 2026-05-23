@@ -27,7 +27,7 @@ export default function LongFormMedicalPage() {
             Your Trusted Healthcare Partner
           </p>
           <h1 className="text-[44px] md:text-[60px] font-serif leading-tight uppercase">
-            About Alhawat <span className="text-[#e11d48]">Medical</span>
+            About MadixFlow <span className="text-[#e11d48]">Medical</span>
           </h1>
           <div className="pt-4 flex items-center justify-center gap-3 text-sm font-medium">
             <Link href="/" className="text-gray-400 hover:text-[#e11d48] transition">Home</Link>

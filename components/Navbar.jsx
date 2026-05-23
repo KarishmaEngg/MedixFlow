@@ -56,8 +56,8 @@ export default function Navbar() {
               scrolled ? "h-10" : "h-11"
             }`}>
               <img 
-                src="/logo.png" 
-                alt="Alhawat Medical" 
+                src="/logo2.jpg" 
+                alt="MadixFlow Medical" 
                 className="h-full w-auto object-contain"
               />
             </div>
